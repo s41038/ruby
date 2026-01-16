@@ -1,0 +1,3 @@
+<%= turbo_stream.replace "cart" do %>
+  <%= render partial: "carts/cart", formats: [:html], locals: { cart: @cart } %>
+<% end %>

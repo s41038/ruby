@@ -1,0 +1,23 @@
+<% content_for :title, "New product" %>
+
+<h1>Dodaj nowy produkt</h1>
+
+<%= form_with(model: @product) do |f| %>
+  <div>
+    <%= f.label :name, "Nazwa" %>
+    <%= f.text_field :name %>
+  </div>
+
+  <div>
+    <%= f.label :price, "Cena" %>
+    <%= f.number_field :price, step: 0.01 %>
+  </div>
+
+  <div>
+    <%= f.label :category_id, "Kategoria" %>
+    <%= f.collection_select :category_id, Category.all, :id, :name %>
+  </div>
+
+  <%= f.submit "Dodaj produkt" %>
+<% end %>
+

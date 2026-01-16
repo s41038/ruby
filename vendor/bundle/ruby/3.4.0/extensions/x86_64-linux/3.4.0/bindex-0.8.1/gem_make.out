@@ -1,0 +1,18 @@
+current directory: /home/andrzej/Pulpit/projektRuby/sklep/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+/usr/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/andrzej/Pulpit/projektRuby/sklep/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251220-455-m79w53 sitelibdir\=./.gem.20251220-455-m79w53 clean
+
+current directory: /home/andrzej/Pulpit/projektRuby/sklep/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251220-455-m79w53 sitelibdir\=./.gem.20251220-455-m79w53
+compiling cruby.c
+linking shared-object skiptrace/internal/cruby.so
+
+current directory: /home/andrzej/Pulpit/projektRuby/sklep/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251220-455-m79w53 sitelibdir\=./.gem.20251220-455-m79w53 install
+/usr/bin/install -c -m 0755 cruby.so ./.gem.20251220-455-m79w53/skiptrace/internal
+
+current directory: /home/andrzej/Pulpit/projektRuby/sklep/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251220-455-m79w53 sitelibdir\=./.gem.20251220-455-m79w53 clean
